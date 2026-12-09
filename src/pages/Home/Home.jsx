@@ -36,7 +36,7 @@ export default function Home() {
                 <h1>WAR THUNDER FORUM ARCHIVE</h1>
                 <p>
                     Preserving the discussions, research and history
-                    of the War Thunder community.
+                    of the War Thunder community. (anyone can contribute to the archive, just contact me (see the about page))
                 </p>
             </div>
 

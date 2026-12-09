@@ -4,6 +4,7 @@ import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar/Navbar";
 import CursorDot from "./components/CursorDot/CursorDot";
 import Home from "./pages/Home/Home";
+import About from "./pages/About/About";
 import ArchiveBrowser from "./pages/ArchiveBrowser/ArchiveBrowser";
 import PageViewer from "./pages/ArchiveBrowser/PageViewer";
 
@@ -28,7 +29,7 @@ function App() {
                         path="/page/:pageId"
                         element={<PageViewer iframeRef={viewerFrameRef} />}
                     />
-                    <Route path="/about" element={<div>About the Archive</div>} />
+                    <Route path="/about" element={<About />} />
                 </Routes>
             </main>
         </>
