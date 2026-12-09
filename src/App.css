@@ -1,10 +1,16 @@
 ﻿@import "./styles/base.css";
 
 .page-content.page-viewer-content {
+    flex: 1;
+    min-height: 0;
     padding: 0;
+    overflow: hidden;
 }
 
 #root:has(.page-viewer-content) {
     max-width: none;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
     border-inline: 0;
 }
