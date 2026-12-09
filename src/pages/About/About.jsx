@@ -6,8 +6,12 @@ export default function About() {
         <center>
           Hello, I go by Armen Lozone. Welcome to my website!<br />
           I have a special interest in military vehicles and their development.<br /> 
-          As such, this site is dedicated to exploring the <strong>history and evolution of military technology</strong>.<br /> 
-          Especially when it comes to <strong>prototypes</strong> and <strong>experimental designs</strong>, be they aircraft, ground or naval vehicles.
+          This site is dedicated to preserving the discussions, research and history of the War Thunder community.<br />
+          If you have any suggestions or feedback, please feel free to contact me.<br />
+          If you want to contribute, please use www.getsinglefile.com to save the forum threads you want to contribute and send them to me via email or discord.<br />
+          Just be sure to load the entire thread before saving it, meaning using only page down button or manually scrolling down.<br />
+          I will then add them to the archive and make them available for everyone to view.<br />
+          Thank you for visiting my site!
         </center>
       </p>
       <br />
@@ -15,9 +19,7 @@ export default function About() {
       <p>
         <center>
           This site is WIP, but I am constantly adding new content and plan to keep doing so as long as my resources allow.<br />
-          The main focus of this site is to explore niche, interesting and/or otherwise unknown <strong>military vehicles</strong> and their <strong>development</strong>.<br />
           I will be adding more articles and information on various topics related to military technology.<br />
-          A secondary interest will be uploading images of <strong>3D models</strong> of vehicles that i have designed/created either from scratch or based on existing designs.<br />
           If you have any suggestions or feedback, please feel free to contact me.
         </center>
       </p>
