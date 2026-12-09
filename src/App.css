@@ -1,0 +1,10 @@
+﻿@import "./styles/base.css";
+
+.page-content.page-viewer-content {
+    padding: 0;
+}
+
+#root:has(.page-viewer-content) {
+    max-width: none;
+    border-inline: 0;
+}

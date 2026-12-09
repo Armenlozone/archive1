@@ -1,0 +1,87 @@
+
+:root {
+    /* Colour palette */
+    --bg: #111;
+    --bg-secondary: #171717;
+    --bg-panel: #1d1d1d;
+
+    --text: #ffffff;
+    --text-secondary: #888888;
+
+    --accent: #5fa8ff;
+    --accent-hover: #9ac9ff;
+
+    --border: #303030;
+
+    /* Typography */
+    --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+    --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+
+    color: var(--text);
+    background: var(--bg);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    min-height: 100%;
+
+    background: var(--bg);
+    color: var(--text);
+
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--sans);
+}
+
+#root {
+    width: 100%;
+    max-width: 1126px;
+
+    min-height: 0;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+
+    border-inline: 1px solid var(--border);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading);
+    color: var(--text);
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--accent-hover);
+}
+
+button {
+    font-family: inherit;
+}

@@ -1,0 +1,242 @@
+.archive-browser {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.browser-heading {
+    margin-bottom: 2rem;
+}
+
+.browser-back {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #888 !important;
+    font-size: .9rem;
+}
+
+.browser-back:hover {
+    color: #5fa8ff !important;
+}
+
+.browser-heading h1 {
+    font-size: 2rem;
+    margin-bottom: .5rem;
+}
+
+.browser-heading p {
+    color: #888;
+}
+
+.browser-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.browser-filters input,
+.browser-filters select {
+    min-width: 0;
+    width: 100%;
+    padding: .9rem 1rem;
+    background: #1b1b1b;
+    color: white;
+    border: 1px solid #303030;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.browser-filters input:focus,
+.browser-filters select:focus {
+    outline: none;
+    border-color: #5fa8ff;
+}
+
+.browser-filters input::placeholder {
+    color: #777;
+}
+
+.browser-results-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: .8rem;
+    margin-bottom: .5rem;
+    border-bottom: 1px solid #303030;
+}
+
+.browser-results-header h2 {
+    font-size: 1.25rem;
+}
+
+.browser-results-header span {
+    color: #888;
+    font-size: .85rem;
+}
+
+.discussion-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.discussion-row {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.25rem 1rem;
+    border-bottom: 1px solid #303030;
+    color: white !important;
+    transition: background .2s;
+}
+
+.discussion-row:hover {
+    background: #1b1b1b;
+}
+
+.discussion-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 42px;
+    background: #252525;
+    border-radius: 5px;
+    color: #5fa8ff;
+    font-size: 1.4rem;
+}
+
+.discussion-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.discussion-info h3 {
+    margin-bottom: .3rem;
+    font-size: 1rem;
+}
+
+.discussion-info p {
+    color: #888;
+    font-size: .85rem;
+}
+
+.discussion-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin-top: .65rem;
+}
+
+.discussion-tags span {
+    padding: .2rem .5rem;
+    background: #252525;
+    border-radius: 3px;
+    color: #aaa;
+    font-size: .7rem;
+}
+
+.discussion-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: .4rem;
+    color: #888;
+    font-size: .8rem;
+    white-space: nowrap;
+}
+
+.discussion-meta span:last-child {
+    color: #5fa8ff;
+}
+
+.browser-empty {
+    padding: 4rem 1rem;
+    text-align: center;
+    color: #888;
+}
+
+.browser-empty h3 {
+    color: white;
+    margin-bottom: .5rem;
+}
+
+@media (max-width: 700px) {
+    .browser-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .discussion-row {
+        align-items: flex-start;
+        gap: .8rem;
+        padding: 1rem .5rem;
+    }
+
+    .discussion-meta {
+        display: none;
+    }
+}
+.nation-dropdown {
+    position: relative;
+    min-width: 180px;
+}
+
+.nation-dropdown-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.75rem 1rem;
+    background: #171717;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.nation-dropdown-button img,
+.nation-dropdown-menu img {
+    width: 24px;
+    height: 16px;
+    object-fit: cover;
+}
+
+.dropdown-arrow {
+    margin-left: auto;
+    font-size: 0.7rem;
+    color: #999;
+}
+
+.nation-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    width: 100%;
+    max-height: 300px;
+    overflow-y: auto;
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 4px;
+    z-index: 100;
+}
+
+.nation-dropdown-menu button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.7rem 1rem;
+    background: transparent;
+    color: #ddd;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+.nation-dropdown-menu button:hover,
+.nation-dropdown-menu button.selected {
+    background: #292929;
+    color: #5fa8ff;
+}
