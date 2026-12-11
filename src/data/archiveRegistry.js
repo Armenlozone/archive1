@@ -810,5 +810,29 @@ export const archivePages = [
         nations: ["Germany"],
         date: "07-12-2026",
         file: "/archives/weaponry/SMAT Submunition for Alpha Jet A - Suggestions _ Aircraft - War Thunder — official forum (07_12_2026 23：50：57).html",
+    },
+    {
+        id: "uaz-469-(fasta-4m):-est-german-type-93-suggestions-ground-war-thunder-official-forum",
+        title: "UAZ 469 (FASTA 4M)： East German Type-93 - Suggestions _ Ground - War Thunder — official forum",
+        category: "ground",
+        nations: ["Germany"],
+        date: "07-12-2026",
+        file: "/archives/ground/UAZ 469 (FASTA 4M)： East German Type-93 - Suggestions _ Ground - War Thunder — official forum (11_12_2026 20：39：37)"
+    },
+    {
+        id: "ru-362-oerlikon-gdd-a-oerlikons-begleitpanzer-suggestions-ground-war-thunder-official-forum",
+        title: "RU 362 Oerlikon GDD-A - Oerlikons Begleitpanzer - Suggestions _ Ground - War Thunder — official forum",
+        category: "ground",
+        nations: ["Germany"],
+        date: "07-12-2026",
+        file: "/archives/ground/RU_362_Oerlikon_GDD-A_-_Oerlikons_Begleitpanzer_-_Suggestions___Ground_-_War_Thunder__official_forum_7.12.2026_200350.html"
+    },
+    {
+        id: "tpz-1-6x6-fuchs-mct-it-does-everything-doesnt-it-data-discussion-machinery-of-war-discussion-war-thunder-official-forum",
+        title: "TPz 1 6x6 Fuchs MCT - It does everything doesn't it? Data _ Discussion - Machinery of War Discussion - War Thunder — official forum",
+        category: "ground",
+        nations: ["Germany"],
+        date: "07-12-2026",
+        file: "/archives/ground/TPz_1_6x6_Fuchs_MCT_-_It_does_everything_doesnt_it_Data__Discussion_-_Machinery_of_War_Discussion_-_War_Thunder__official_forum_7.12.2026_205800.html"
     }
 ];
